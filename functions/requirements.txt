@@ -1,0 +1,11 @@
+# Filename: requirements.txt
+# Description:
+# This file lists all Python dependencies required for the Firebase Cloud Functions
+# in the automated marking system. These packages support Firebase integration,
+# image processing, and OCR (Optical Character Recognition).
+
+firebase_functions~=0.1.0      # Firebase Functions SDK for Python
+firebase-admin                 # Firebase Admin SDK for Firestore and Storage access
+google-cloud-vision            # Google Cloud Vision API for handwriting OCR
+opencv-python-headless         # OpenCV for image preprocessing (headless version for server)
+numpy                          # Used in image processing (e.g., projection profiles, binarization)
